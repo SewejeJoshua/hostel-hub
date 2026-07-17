@@ -11,6 +11,8 @@ import StudentDashboard from "./pages/StudentDashboard.tsx";
 import AgentDashboard from "./pages/AgentDashboard.tsx";
 import AdminDashboard from "./pages/AdminDashboard.tsx";
 import Payment from "./pages/Payment.tsx";
+import Signup from "@/components/auth/Signup.tsx";
+import Login from "@/components/auth/login.tsx";
 
 const queryClient = new QueryClient();
 
@@ -31,6 +33,8 @@ const App = () => (
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/admin/*" element={<AdminDashboard />} />
           <Route path="/payment" element={<Payment />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/login" element={<Login />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
